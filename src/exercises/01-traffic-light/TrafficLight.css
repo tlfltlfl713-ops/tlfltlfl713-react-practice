@@ -88,3 +88,28 @@ body {
 .actions button:active {
   transform: scale(0.96);
 }
+.traffic-app {
+  transition: background-color 0.3s;
+}
+
+/* 배경색 변경 */
+.traffic-app[data-signal="red"] {
+  background-color: #fee2e2;
+}
+.traffic-app[data-signal="yellow"] {
+  background-color: #fef9c3;
+}
+.traffic-app[data-signal="green"] {
+  background-color: #dcfce7;
+}
+
+/* 안내 문구 글자색 변경 */
+.traffic-app[data-signal="red"] .message {
+  color: #dc2626;
+}
+.traffic-app[data-signal="yellow"] .message {
+  color: #ca8a04;
+}
+.traffic-app[data-signal="green"] .message {
+  color: #16a34a;
+}
